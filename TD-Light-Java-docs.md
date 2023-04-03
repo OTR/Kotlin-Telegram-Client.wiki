@@ -6,6 +6,8 @@
 
 [TD Light Java generated Java Doc's](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/package-tree.html)
 
+https://tdlight-team.github.io/tdlight-docs/tdlight.api/module-summary.html
+
 ## How to use TD Light Java in your Kotlin/Java project?
 
 ### 1. Add a custom Maven repository to the `repositories` block in your `build.gradle` file:
