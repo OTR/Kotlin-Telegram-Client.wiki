@@ -97,4 +97,7 @@ import it.tdlight.tdlight.ClientManager
 val client: TelegramClient = ClientManager.create()
 
 client.initialize(onUpdate(authorized), onError, onError)
+client.send(TdApi.ImportContacts(arrayOf(contact)))
+client.send(TdApi.CreatePrivateChat(userId, false))
+client.send(TdApi.SendMessage(chatId, inputMessageContent))
 ```
