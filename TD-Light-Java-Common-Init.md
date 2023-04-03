@@ -20,6 +20,12 @@ No constructors
 
 ## Pubic class methods:
 
+### Start method
+
+Initialize Tdlib
+
+Throws `CantLoadLibrary` An exception that is thrown when the LoadLibrary class fails to load the library.	
+
 ```java
 public static void start() throws CantLoadLibrary {
     // ... 
