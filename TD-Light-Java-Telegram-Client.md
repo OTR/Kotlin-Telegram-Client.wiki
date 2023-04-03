@@ -26,7 +26,7 @@ public interface TelegramClient {
 
 ```java
 public interface TelegramClient {
-    // ...
+// ...
     void initialize(UpdatesHandler updatesHandler,
                     ExceptionHandler updateExceptionHandler,
                     ExceptionHandler defaultExceptionHandler);
@@ -64,7 +64,8 @@ public interface TelegramClient {
 ```java
 public interface TelegramClient {
 // ...
-    default <R extends TdApi.Object> void send(TdApi.Function<R> query, ResultHandler<R> resultHandler) {
+    default <R extends TdApi.Object> void send(TdApi.Function<R> query,
+                                               ResultHandler<R> resultHandler) {
         send(query, resultHandler, null);
     }
 // ...
