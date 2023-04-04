@@ -7,3 +7,7 @@ Android application written in Kotlin making use of TDLight library to interact 
 ## Documentation for TD Light Java library
 
 [[TD Light Java docs|TD-Light-Java-docs]]
+
+## Examples of usage TD Light Java
+
+[Example in Java by TD Light Team ](https://github.com/tdlight-team/tdlight-java/blob/master/example/src/main/java/it/tdlight/example/Example.java)
