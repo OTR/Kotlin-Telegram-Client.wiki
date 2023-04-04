@@ -8,6 +8,8 @@
 
 https://tdlight-team.github.io/tdlight-docs/tdlight.api/module-summary.html
 
+[Official Telegram TD Lib documentation](https://core.telegram.org/tdlib/getting-started)
+
 ## How to use TD Light Java in your Kotlin/Java project?
 
 ### 1. Add a custom Maven repository to the `repositories` block in your `build.gradle` file:
