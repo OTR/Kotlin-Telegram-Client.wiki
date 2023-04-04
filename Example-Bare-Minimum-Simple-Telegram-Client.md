@@ -11,6 +11,9 @@ import it.tdlight.jni.TdApi
 import it.tdlight.jni.TdApi.AuthorizationState
 import kotlin.io.path.Path
 
+/**
+ * FIXME: Aint working yet
+ */
 private class MyTelegramClient {
 
     val client: SimpleTelegramClient = SimpleTelegramClient(
