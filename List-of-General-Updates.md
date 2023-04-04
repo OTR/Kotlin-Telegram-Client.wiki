@@ -11,6 +11,7 @@
 * UpdateChatThemes
 * UpdateConnectionState
 * UpdateDiceEmojis
+* UpdateDefaultReactionType
 * UpdateFileDownloads
 * UpdateHavePendingNotifications
 * UpdateNewChat
