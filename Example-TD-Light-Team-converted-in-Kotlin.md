@@ -158,7 +158,7 @@ import kotlin.io.path.Path
 
 object Main {
 
-    private val ADMIN_ID: TdApi.MessageSender = TdApi.MessageSenderUser(2049082012)
+    private val ADMIN_ID: TdApi.MessageSender = TdApi.MessageSenderUser(667900586)
 
     private val client: SimpleTelegramClient = SimpleTelegramClient(
         TDLibSettings.create(APIToken.example()).apply {
