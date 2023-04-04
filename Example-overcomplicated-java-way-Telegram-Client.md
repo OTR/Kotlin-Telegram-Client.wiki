@@ -13,6 +13,9 @@ import org.slf4j.LoggerFactory
 val logger: Logger = LoggerFactory.getLogger("MY_OWN_LOGGER")
 val chatId: Long = System.getenv("TELEGRAM_RECIPIENT_CHAT_ID").toLong()
 
+/**
+* FIXME: Aint working yet
+**/
 fun main() {
 
     val client: TelegramClient = ClientManager.create()
