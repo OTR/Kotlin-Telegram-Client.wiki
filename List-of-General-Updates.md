@@ -19,4 +19,4 @@
 * UpdateSelectedBackground
 * UpdateUnreadChatCount
 * UpdateUnreadMessageCount
-* UpdateUser
+* [[UpdateUser|Td-Api-Update-User]]
