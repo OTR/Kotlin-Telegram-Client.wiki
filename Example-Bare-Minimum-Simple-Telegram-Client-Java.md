@@ -60,7 +60,26 @@ object Minimal {
 }
 ```
 
-Manually corrected after conversion:
+The same example but manually corrected and sinplified after conversion:
 
 ```kotlin
+package com.example
+
+import it.tdlight.client.APIToken
+import it.tdlight.client.AuthenticationData
+import it.tdlight.client.SimpleTelegramClient
+import it.tdlight.client.TDLibSettings
+import it.tdlight.common.Init
+import kotlin.io.path.Path
+
+fun main(args: Array<String>) {
+    Init.start()
+    val client: SimpleTelegramClient = SimpleTelegramClient(
+        TDLibSettings.create(APIToken.example()).apply {
+            databaseDirectoryPath = Path("").resolve("tdlib")
+        }
+    )
+    client.start(AuthenticationData.consoleLogin())
+    client.waitForExit()
+}
 ```
