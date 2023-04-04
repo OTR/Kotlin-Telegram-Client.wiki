@@ -16,6 +16,8 @@ Android application written in Kotlin making use of TDLight library to interact 
 
 [Oficial Telegram Example in Java](https://github.com/tdlib/td/blob/b3ab664a18f8611f4dfcd3054717504271eeaa7a/example/java/org/drinkless/tdlib/example/Example.java)
 
+[More Complex Example in Java by TD Light Team](https://github.com/tdlight-team/tdlight/blob/master/example/java/org/drinkless/tdlib/example/Example.java)
+
 ## Examples of usage TD Light Java
 
 [Example in Java by TD Light Team ](https://github.com/tdlight-team/tdlight-java/blob/master/example/src/main/java/it/tdlight/example/Example.java)
