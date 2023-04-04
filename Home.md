@@ -4,9 +4,17 @@
 
 Android application written in Kotlin making use of TDLight library to interact with Telegram API. Jetpack Compose is used for UI.
 
+## Documentation for TD Lib
+
+[](https://core.telegram.org/tdlib/getting-started)
+
 ## Documentation for TD Light Java library
 
 [[TD Light Java docs|TD-Light-Java-docs]]
+
+## Examples of usage TD Lib
+
+[Oficial Telegram Example in Java](https://github.com/tdlib/td/blob/b3ab664a18f8611f4dfcd3054717504271eeaa7a/example/java/org/drinkless/tdlib/example/Example.java)
 
 ## Examples of usage TD Light Java
 
