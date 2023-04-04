@@ -1,3 +1,5 @@
+The following example was taken from [Java example](https://github.com/tdlight-team/tdlight-java/blob/master/example/src/main/java/it/tdlight/example/Example.java) by TD Light Team, but all the Handlers were removed. So the client just successfully logs in and does nothing.
+
 ```java
 package com.example;
 
