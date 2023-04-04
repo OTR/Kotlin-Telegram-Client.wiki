@@ -1,4 +1,4 @@
-This is the same example as the official TD Light Team's example [posted here](https://github.com/tdlight-team/tdlight-java/blob/master/example/src/main/java/it/tdlight/example/Example.java) but automatically converted into Kotlin using IntelliJ IDEA's or Android Studio's builtin plugin converter.
+### This is the same example as the official TD Light Team's example [posted here](https://github.com/tdlight-team/tdlight-java/blob/master/example/src/main/java/it/tdlight/example/Example.java) but automatically converted into Kotlin using IntelliJ IDEA's or Android Studio's builtin plugin converter.
 
 ```kotlin
 package com.example
@@ -141,8 +141,95 @@ object Main {
 }
 ```
 
-The Same example with the same functionality but manually corrected and simplified:
+### The Same example with the same functionality but manually corrected and simplified:
 
 ```kotlin
-TODO()
+package com.example
+
+import it.tdlight.client.APIToken
+import it.tdlight.client.AuthenticationData
+import it.tdlight.client.CommandHandler
+import it.tdlight.client.Result
+import it.tdlight.client.SimpleTelegramClient
+import it.tdlight.client.TDLibSettings
+import it.tdlight.common.Init
+import it.tdlight.jni.TdApi
+import kotlin.io.path.Path
+
+object Main {
+
+    private val ADMIN_ID: TdApi.MessageSender = TdApi.MessageSenderUser(2049082012)
+
+    private val client: SimpleTelegramClient = SimpleTelegramClient(
+        TDLibSettings.create(APIToken.example()).apply {
+            databaseDirectoryPath = Path("").resolve("tdlib")
+        }
+    )
+
+    fun main() {
+        Init.start()
+        client.apply {
+            start(AuthenticationData.consoleLogin())
+            addUpdateHandler(TdApi.UpdateAuthorizationState::class.java) { update -> onUpdateAuthorizationState(update) }
+            addUpdateHandler(TdApi.UpdateNewMessage::class.java) { update -> onUpdateNewMessage(update) }
+            // One way of passing Handler
+            addCommandHandler<TdApi.Update>("stop", stopCommandHandler())
+            // Another way of passing Handler
+            addCommandHandler<TdApi.Update>("finish") {chat, commandSender, arguments ->
+                finishCommandHandler(chat, commandSender, arguments)
+            }
+            waitForExit()
+        }
+    }
+
+    private fun onUpdateAuthorizationState(update: TdApi.UpdateAuthorizationState) {
+        when (update.authorizationState) {
+            is TdApi.AuthorizationStateReady -> println("Logged in")
+            is TdApi.AuthorizationStateClosing -> println("Closing...")
+            is TdApi.AuthorizationStateClosed ->  println("Closed")
+            is TdApi.AuthorizationStateLoggingOut ->  println("Logging out...")
+            else -> println("Unsupported state: ${update.authorizationState}")
+        }
+    }
+
+    private fun onUpdateNewMessage(update: TdApi.UpdateNewMessage) {
+        val messageContent: TdApi.MessageContent = update.message.content
+        val text: String = if (messageContent is TdApi.MessageText ) {
+            messageContent.text.text
+        } else {
+            messageContent.javaClass.simpleName
+        }
+
+        client.send(TdApi.GetChat(update.message.chatId)) { chatIdResult: Result<TdApi.Chat> ->
+            val chat = chatIdResult.get()
+            val chatName = chat.title
+            println("Received new message from chat $chatName: $text")
+        }
+    }
+
+    private fun stopCommandHandler() = CommandHandler { chat, commandSender, arguments ->
+        if (isAdmin(commandSender)) {
+            // Stop the client
+            println("Received stop command. closing...")
+            client.sendClose()
+        }
+    }
+
+    private fun finishCommandHandler(
+        chat: TdApi.Chat, commandSender: TdApi.MessageSender, arguments: String
+    ){
+        if (isAdmin(commandSender)) {
+            // Stop the client
+            println("Received stop command. closing...")
+            client.sendClose()
+        }
+    }
+
+    private fun isAdmin(sender: TdApi.MessageSender): Boolean = sender == ADMIN_ID
+
+}
+
+fun main() {
+    Main.main()
+}
 ```
