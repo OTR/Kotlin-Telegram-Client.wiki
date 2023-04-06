@@ -11,10 +11,10 @@ With strikethrough style marked uninterested Update Types.
 * [[UpdateChatPosition|Td-Api-Update-Chat-Position]] - represents an update about the new position of a chat in a chat list.
 * ~UpdateChatThemes - represents an update about the list of chat themes available to the user. This update is typically sent when the user opens the chat themes settings page in the Telegram client.~
 * ~UpdateConnectionState - represents an update about the current connection state of the client. This class doesn't provide any useful information about the connection state itself. You can check the connection state by calling the getConnectionState method of the TelegramClient class.~
-* UpdateDiceEmojis
-* UpdateDefaultReactionType
-* UpdateFileDownloads
-* UpdateHavePendingNotifications
+* ~UpdateDiceEmojis - represents a Telegram update about a new animated dice emoji. `probability` field (Double): The probability of the dice to roll each number from 1 to 6.~
+* ~UpdateDefaultReactionType - represents an update of the default type of reactions to new messages in a chat. When a new message is sent, this default reaction type will be automatically added as a reaction to the message.~
+* ~UpdateFileDownloads - represents changes in the list of downloaded files. Field `fileType`: (TdApi.FileType) representing the type of the downloaded files.~
+* ~UpdateHavePendingNotifications - represents a change in the user's pending notification state. It is usually sent when there are pending notification updates that haven't been retrieved yet by the user. When a user has pending notifications, the Telegram server will keep them until the user retrieves them. This update is sent to inform the client that there are still pending notifications on the server, even if they haven't been retrieved yet. This class is used to notify the user of pending notifications, so they can retrieve them if they want to.~
 * UpdateNewChat
 * UpdateScopeNotificationSettings
 * UpdateSelectedBackground
