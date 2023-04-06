@@ -9,8 +9,8 @@ With strikethrough style marked uninterested Update Types.
 * UpdateChatFilters - represents an incoming update of chat filters.
 * [[UpdateChatLastMessage|Td-Api-Update-Chat-Last-Message]] - represents an incoming update about the last message in a chat. This update is sent when the last message changes in the chat or when the chat is opened.
 * [[UpdateChatPosition|Td-Api-Update-Chat-Position]] - represents an update about the new position of a chat in a chat list.
-* UpdateChatThemes
-* UpdateConnectionState
+* ~UpdateChatThemes - represents an update about the list of chat themes available to the user. This update is typically sent when the user opens the chat themes settings page in the Telegram client.~
+* ~UpdateConnectionState - represents an update about the current connection state of the client. This class doesn't provide any useful information about the connection state itself. You can check the connection state by calling the getConnectionState method of the TelegramClient class.~
 * UpdateDiceEmojis
 * UpdateDefaultReactionType
 * UpdateFileDownloads
