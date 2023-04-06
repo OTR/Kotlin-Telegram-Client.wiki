@@ -4,10 +4,10 @@
 * UpdateChatFilters - represents an incoming update of chat filters.
 * [[UpdateChatLastMessage|Td-Api-Update-Chat-Last-Message]] - represents an incoming update about the last message in a chat. This update is sent when the last message changes in the chat or when the chat is opened.
 * [[UpdateChatPosition|Td-Api-Update-Chat-Position]] - represents an update about the new position of a chat in a chat list.
-* [[UpdateNewChat|]] - represents an update about a new chat created or added to the list of chats. This update is generated whenever a new chat is created or added to the user's chat list.
-* [[UpdateUnreadChatCount|]] - represents an update about the number of unread messages in a chat.
-* [[UpdateUnreadMessageCount|]] - represents an update about the number of unread chat messages. It is used to notify the user about the number of unread messages in a chat. The update is sent by TDLib when the number of unread messages in a chat changes. The client can use this update to display the number of unread messages to the user.
-* [[UpdateUser|Td-Api-Update-User]]
+* [[UpdateNewChat|Td-Api-Update-New-Chat]] - represents an update about a new chat created or added to the list of chats. This update is generated whenever a new chat is created or added to the user's chat list.
+* [[UpdateUnreadChatCount|Td-Api-Update-Unread-Chat-Count]] - represents an update about the number of unread messages in a chat.
+* [[UpdateUnreadMessageCount|Td-Api-Update-Unread-Message-Count]] - represents an update about the number of unread chat messages. It is used to notify the user about the number of unread messages in a chat. The update is sent by TDLib when the number of unread messages in a chat changes. The client can use this update to display the number of unread messages to the user.
+* [[UpdateUser|Td-Api-Update-User]] - This update is sent whenever the user profile information is updated.
 
 ## Uninterested Update Types
 
