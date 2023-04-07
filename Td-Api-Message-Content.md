@@ -12,49 +12,97 @@ Contains the content of a message. Abstract base class that have the following s
 
 [Generated docs for `TdApi.MessageText`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageText.html)
 
-## Class `TdApi.Message`
+## Class `TdApi.MessageAnimation`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
+
+[TdApi.MessageAnimation](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAnimation.html)
+
+## Class `TdApi.MessageAudio`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
+
+[TdApi.MessageAudio](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAudio.html)
+
+## Class `TdApi.MessageBasicGroupChatCreate`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
+
+[TdApi.MessageBasicGroupChatCreate](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageBasicGroupChatCreate.html)
+
+## Class `TdApi.MessageCall`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
+
+[TdApi.MessageCall](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageCall.html)
+
+## Class `TdApi.MessageAddMembers`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
+
+[TdApi.MessageChatAddMembers](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatAddMembers.html)
+
+## Class `TdApi.MessageChatChangePhoto`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
+
+[TdApi.MessageChatChangePhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatChangePhoto.html)
+
+## Class `TdApi.MessageChatChangeTitle`
 
 ### Properties
 
-## Class `TdApi.Message`
+### Reference
 
-### Properties
+[TdApi.MessageChatChangeTitle](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatChangeTitle.html)
 
-## Class `TdApi.Message`
+### References to other subclasses
 
-### Properties
-
-## Class `TdApi.Message`
-
-### Properties
-
-## Class `TdApi.Message`
-
-### Properties
+ * [TdApi.MessageChatDeleteMember](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatDeleteMember.html)
+ * [TdApi.MessageChatDeletePhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatDeletePhoto.html)
+ * [TdApi.MessageChatJoinByLink](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatJoinByLink.html)
+ * [TdApi.MessageChatSetTtl](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatSetTtl.html)
+ * [TdApi.MessageChatUpgradeFrom](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatUpgradeFrom.html)
+ * [TdApi.MessageChatUpgradeTo](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatUpgradeTo.html)
+ * [TdApi.MessageContact](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageContact.html)
+ * [TdApi.MessageContactRegistered](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageContactRegistered.html)
+ * [TdApi.MessageCustomServiceAction](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageCustomServiceAction.html)
+ * [TdApi.MessageDocument](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageDocument.html)
+ * [TdApi.MessageExpiredPhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageExpiredPhoto.html)
+ * [TdApi.MessageExpiredVideo](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageExpiredVideo.html)
+ * [TdApi.MessageGame](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageGame.html)
+ * [TdApi.MessageGameScore](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageGameScore.html)
+ * [TdApi.MessageInvoice](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageInvoice.html)
+ * [TdApi.MessageLocation](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageLocation.html)
+ * [TdApi.MessagePassportDataReceived](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePassportDataReceived.html)
+ * [TdApi.MessagePassportDataSent](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePassportDataSent.html)
+ * [TdApi.MessagePaymentSuccessful](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePaymentSuccessful.html)
+ * [TdApi.MessagePaymentSuccessfulBot](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePaymentSuccessfulBot.html)
+ * [TdApi.MessagePhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePhoto.html)
+ * [TdApi.MessagePinMessage](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePinMessage.html)
+ * [TdApi.MessagePoll](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessagePoll.html)
+ * [TdApi.MessageScreenshotTaken](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageScreenshotTaken.html)
+ * [TdApi.MessageSticker](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageSticker.html)
+ * [TdApi.MessageSupergroupChatCreate](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageSupergroupChatCreate.html)
+ * [TdApi.MessageText](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageText.html)
+ * [TdApi.MessageUnsupported](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageUnsupported.html)
+ * [TdApi.MessageVenue](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageVenue.html)
+ * [TdApi.MessageVideo](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageVideo.html)
+ * [TdApi.MessageVideoNote](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageVideoNote.html)
+ * [TdApi.MessageVoiceNote](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageVoiceNote.html)
+ * [TdApi.MessageWebsiteConnected](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageWebsiteConnected.html)
 
 ## Example
 
