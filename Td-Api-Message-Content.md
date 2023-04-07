@@ -4,9 +4,13 @@
 
 Contains the content of a message. Abstract base class that have the following subclasses:
 
+## Reference
+
+ * [Generated docs of `TdApi.MessageContent`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageContent.html)
+
 # Class `TdApi.MessageText`
 
-A text message.
+Represents a text message.
 
 ## Properties
 
@@ -19,7 +23,22 @@ A text message.
 
 [Generated docs for `TdApi.FormattedText`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.FormattedText.html)
 
-### References to other subclasses
+## Example
+
+```kotlin
+// This class is an abstract base class. Contains the content of a message.
+val content: TdApi.MessageContent = message.content
+when (content) {
+    is TdApi.MessageText -> {
+        // A preview of the web page that's mentioned in the text; may be null.
+        val webPage: TdApi.WebPage = content.webPage
+        // A text with some entities.
+        val formattedText: TdApi.FormattedText = content.text
+    }
+}
+```
+
+#### References to other subclasses
 
  * [TdApi.MessageAnimation](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAnimation.html)
  * [TdApi.MessageAudio](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAudio.html)
@@ -61,9 +80,3 @@ A text message.
  * [TdApi.MessageVideoNote](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageVideoNote.html)
  * [TdApi.MessageVoiceNote](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageVoiceNote.html)
  * [TdApi.MessageWebsiteConnected](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageWebsiteConnected.html)
-
-## Example
-
-## Reference
-
- * [Generated docs of `TdApi.MessageContent`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageContent.html)
