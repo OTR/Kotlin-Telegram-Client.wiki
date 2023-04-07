@@ -8,59 +8,67 @@ Only `*MentionName`, `*PreCode` and `*TextUrl` has public properties, other subc
 
 # Class `TdApi.TextEntityTypeMentionName`
 
+A text shows instead of a raw mention of the user (e.g., when the user has no username).
 
-## Property
+### Property
 
- * `userId` : **Long** - 
+ * `userId` : **Long** - Identifier of the mentioned user.
 
-## Reference
+### Reference
 
 [TdApi.TextEntityTypeMentionName](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeMentionName.html)
 
 # Class `TdApi.TextEntityTypePreCode`
 
-## Property
+Text that must be formatted as if inside pre, and code HTML tags.
 
- * `language` : **String** - 
+### Property
 
-## Reference
+ * `language` : **String** - Programming language of the code; as defined by the sender.
+
+### Reference
+
+[TdApi.TextEntityTypePreCode](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypePreCode.html)
 
 # Class `TdApi.TextEntityTypeTextUrl`
 
-## Property
+A text description shown instead of a raw URL.
 
- * `url` : **String** - 
+### Property
 
-## Reference
+ * `url` : **String** - HTTP or tg:// URL to be opened when the link is clicked.
+
+### Reference
+
+[TdApi.TextEntityTypeTextUrl](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeTextUrl.html)
 
 ## Other subclasses are:
 
- * [`TdApi.TextEntityTypeBold`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeBold.html) - represents ...
+ * [`TdApi.TextEntityTypeBold`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeBold.html) - represents a bold text.
 
- * [`TdApi.TextEntityTypeBotCommand`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeBotCommand.html) - represents
+ * [`TdApi.TextEntityTypeBotCommand`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeBotCommand.html) - represents a bot command, beginning with "/". This shouldn't be highlighted if there are no bots in the chat.
 
- * [`TdApi.TextEntityTypeCashtag`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeCashtag.html) - represents
+ * [`TdApi.TextEntityTypeCashtag`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeCashtag.html) - represents a cashtag text, beginning with "$" and consisting of capital english letters (i.e. "$USD").
 
- * [`TdApi.TextEntityTypeCode`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeCode.html) - represents
+ * [`TdApi.TextEntityTypeCode`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeCode.html) - represents a text that must be formatted as if inside a code HTML tag.
 
- * [`TdApi.TextEntityTypeEmailAddress`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeEmailAddress.html) - represents
+ * [`TdApi.TextEntityTypeEmailAddress`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeEmailAddress.html) - represents an email address.
 
- * [`TdApi.TextEntityTypeHashtag`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeHashtag.html) - represents
+ * [`TdApi.TextEntityTypeHashtag`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeHashtag.html) - represents a hashtag text, beginning with "#".
 
- * [`TdApi.TextEntityTypeItalic`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeItalic.html) - represents
+ * [`TdApi.TextEntityTypeItalic`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeItalic.html) - represents an italic text.
 
- * [`TdApi.TextEntityTypeMention`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeMention.html) - represents
+ * [`TdApi.TextEntityTypeMention`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeMention.html) - represents a mention of a user by their username.
 
- * [`TdApi.TextEntityTypePhoneNumber`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypePhoneNumber.html) - represents
+ * [`TdApi.TextEntityTypePhoneNumber`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypePhoneNumber.html) - represents a phone number.
 
- * [`TdApi.TextEntityTypePre`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypePre.html) - represents
+ * [`TdApi.TextEntityTypePre`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypePre.html) - represents a text that must be formatted as if inside a pre HTML tag.
 
- * [`TdApi.TextEntityTypeStrikethrough`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeStrikethrough.html) - represents
+ * [`TdApi.TextEntityTypeStrikethrough`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeStrikethrough.html) - represents a strikethrough text.
 
- * [`TdApi.TextEntityTypeUnderline`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeUnderline.html) - represents
+ * [`TdApi.TextEntityTypeUnderline`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeUnderline.html) - represents an underlined text.
 
- * [`TdApi.TextEntityTypeUrl`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeUrl.html) - represents
-
+ * [`TdApi.TextEntityTypeUrl`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TextEntityTypeUrl.html) - represents an HTTP URL.
 
 ## Example
 
