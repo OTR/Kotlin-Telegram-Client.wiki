@@ -16,7 +16,7 @@ This update is only applicable to chats with the `canBeReported` flag set to `tr
 
  * `chatId`: **Int** - Identifier of the chat with the changed last message.
  * `lastMessage`: **[[TdApi.Message|Td-Api-Message]]** - The new last message in the chat; may be `null`.
- * `positions`: **Array<TdApi.ChatPosition>** - The new positions of the chat in the chat list.
+ * `positions`: **Array<[[TdApi.ChatPosition|Td-Api-Chat-Position]]>** - The new positions of the chat in the chat list.
 
 The last message of a chat was changed. If `lastMessage` is `null`, then the last message in the chat became unknown. Some new unknown messages might be added to the chat in this case.
 
