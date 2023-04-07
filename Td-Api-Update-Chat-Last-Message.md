@@ -14,7 +14,7 @@ This update is only applicable to chats with the `canBeReported` flag set to `tr
 
 ## Properties
 
- * `chatId`: **Int** - Identifier of the chat with the changed last message.
+ * `chatId`: **Long** - Identifier of the chat with the changed last message.
  * `lastMessage`: **[[TdApi.Message|Td-Api-Message]]** - The new last message in the chat; may be `null`.
  * `positions`: **Array<[[TdApi.ChatPosition|Td-Api-Chat-Position]]>** - The new positions of the chat in the chat list.
 
