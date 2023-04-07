@@ -1,4 +1,4 @@
-# TdApi.UpdateUser
+# Class `TdApi.UpdateUser`
 
 ## Description
 
