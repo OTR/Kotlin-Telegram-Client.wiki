@@ -14,6 +14,12 @@ Android application written in Kotlin making use of TDLight library to interact 
 
 [[TD Light Java docs|TD-Light-Java-docs]]
 
+### Notice the difference in documentation between:
+
+[Td Light Team's Td Light generated docs](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.MessageContent.html)
+ and [Td Lib X generated docs](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageContent.html)
+
+
 ## Examples of usage TD Lib
 
 [Oficial Telegram Example in Java](https://github.com/tdlib/td/blob/b3ab664a18f8611f4dfcd3054717504271eeaa7a/example/java/org/drinkless/tdlib/example/Example.java)
