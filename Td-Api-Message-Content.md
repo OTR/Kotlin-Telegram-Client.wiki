@@ -12,64 +12,15 @@ Contains the content of a message. Abstract base class that have the following s
 
 [Generated docs for `TdApi.MessageText`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageText.html)
 
-## Class `TdApi.MessageAnimation`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageAnimation](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAnimation.html)
-
-## Class `TdApi.MessageAudio`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageAudio](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAudio.html)
-
-## Class `TdApi.MessageBasicGroupChatCreate`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageBasicGroupChatCreate](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageBasicGroupChatCreate.html)
-
-## Class `TdApi.MessageCall`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageCall](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageCall.html)
-
-## Class `TdApi.MessageAddMembers`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageChatAddMembers](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatAddMembers.html)
-
-## Class `TdApi.MessageChatChangePhoto`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageChatChangePhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatChangePhoto.html)
-
-## Class `TdApi.MessageChatChangeTitle`
-
-### Properties
-
-### Reference
-
-[TdApi.MessageChatChangeTitle](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatChangeTitle.html)
-
 ### References to other subclasses
 
+ * [TdApi.MessageAnimation](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAnimation.html)
+ * [TdApi.MessageAudio](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageAudio.html)
+ * [TdApi.MessageBasicGroupChatCreate](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageBasicGroupChatCreate.html)
+ * [TdApi.MessageCall](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageCall.html)
+ * [TdApi.MessageChatAddMembers](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatAddMembers.html)
+ * [TdApi.MessageChatChangePhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatChangePhoto.html)
+ * [TdApi.MessageChatChangeTitle](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatChangeTitle.html)
  * [TdApi.MessageChatDeleteMember](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatDeleteMember.html)
  * [TdApi.MessageChatDeletePhoto](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatDeletePhoto.html)
  * [TdApi.MessageChatJoinByLink](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageChatJoinByLink.html)
