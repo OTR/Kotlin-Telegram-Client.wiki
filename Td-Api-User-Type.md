@@ -34,6 +34,6 @@ No information on the user besides the user identifier is available, yet this us
 ### Reference
 
  * [Generated docs for `TdApi.UserTypeBot`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeBot.html)
- * [[Generated docs for `TdApi.UserTypeDeleted`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeDeleted.html)
- * [[Generated docs for `TdApi.UserTypeRegular`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeRegular.html)
- * [[Generated docs for `TdApi.UserTypeUnknown`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeUnknown.html)
+ * [Generated docs for `TdApi.UserTypeDeleted`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeDeleted.html)
+ * [Generated docs for `TdApi.UserTypeRegular`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeRegular.html)
+ * [Generated docs for `TdApi.UserTypeUnknown`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UserTypeUnknown.html)
