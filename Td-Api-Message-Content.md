@@ -4,13 +4,20 @@
 
 Contains the content of a message. Abstract base class that have the following subclasses:
 
-## Class `TdApi.MessageText`
+# Class `TdApi.MessageText`
 
-### Properties
+A text message.
 
-### Reference
+## Properties
+
+ * `text` : **[[TdApi.FormattedText|Td-Api-Formatted-Text]]** - A text of the message with some entities.
+ * `webPage` : **[[TdApi.WebPage|Td-Api-Web-Page]]** - A preview of the web page that's mentioned in the text; may be null.
+
+## Reference
 
 [Generated docs for `TdApi.MessageText`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.MessageText.html)
+
+[Generated docs for `TdApi.FormattedText`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.FormattedText.html)
 
 ### References to other subclasses
 
