@@ -1,9 +1,5 @@
 # Class `TdApi.UpdateChatLastMessage`
 
-[TD Lib generated docs](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1update_chat_last_message.html)
-
-[TD Light Java generated docs](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UpdateChatLastMessage.html)
-
 ## Description
 
 Represents an incoming update about the last message in a chat. This update is sent when the last message changes in the chat or when the chat is opened.
@@ -24,3 +20,9 @@ The last message of a chat was changed. If `lastMessage` is `null`, then the las
 
 ```kotlin
 ```
+
+## Reference
+
+[TD Lib generated docs](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1update_chat_last_message.html)
+
+[TD Light Java generated docs](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UpdateChatLastMessage.html)
