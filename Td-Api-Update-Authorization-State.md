@@ -14,6 +14,10 @@ Represents an incoming update about the authorization state of the user.
 
 ## Possible values of `authorizationState`
 
+NOTE: that TD Light Java aside from TD Lib has no `Wait Encryption Key` State.
+
+[Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1authorization_state_wait_encryption_key.html), [TDLib X ref](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.AuthorizationStateWaitEncryptionKey.html)
+
 | Name & Type | Description |
 | --- | --- |
 | Closed `TdApi.AuthorizationStateClosed` | The user is no longer authorized |
@@ -40,6 +44,10 @@ when (authorizationState) {
 
  * [Generated docs for `TdApi.UpdateAuthorizationState`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UpdateAuthorizationState.html)
  * [Generated docs for `TdApi.AuthorizationState`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationState.html)
+ * [Core Telegram's Team generated docs for `AuthorizationState]`(https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_authorization_state.html)
+
+Reference for subclasses
+
  * [TdApi.AuthorizationStateClosed](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateClosed.html)
  * [TdApi.AuthorizationStateClosing](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateClosing.html)
  * [TdApi.AuthorizationStateLoggingOut](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateLoggingOut.html)
