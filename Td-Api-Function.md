@@ -13,14 +13,8 @@ The TdApi.Function class has the following methods:
  * `to_dict()` - Returns a dictionary representation of the TdApi.Function object.
  * `from_dict(data: dict)` - Creates a `TdApi.Function` object from a dictionary.
 
-To use the TdApi.Function class, developers need to first create an instance of the class and set the appropriate input parameters. For example, to send a message to a Telegram user, developers can create a TdApi.Function object with the function_name `sendMessage` and the input parameters `chat_id` and `text`:
+To use the `TdApi.Function` class, developers need to first create an instance of the class and set the appropriate input parameters. For example, to send a message to a Telegram user, developers can create a `TdApi.SendMessage` object with the input parameters `chat_id` and `text`:
 
-```kotlin
-function = TdApi.Function(
-    function_name='sendMessage',
-    input={'chat_id': 12345, 'text': 'Hello, World!'}
-)
-```
 
 The `TdApi.Function` object can then be passed to the TDLib client's `send()` method to send the function call to the Telegram server:
 
@@ -29,7 +23,15 @@ val client: TelegramClient = ClientManager.create()
 // ...
 // configure and initialize the client
 // ...
-client.send(TdApi.SendMessage(), ResultHandler<TdApi.Message> { 
+// Build a send message request
+val sendMessageQuery: TdApi.SendMessage = TdApi.SendMessage().apply {
+    chatId = 42424242L
+    inputMessageContent = TdApi.InputMessageText().apply {
+        text = TdApi.FormattedText().apply { text = "Hello, World!" }
+    }
+}
+// Call client's send method
+client.send(sendMessageQuery, ResultHandler<TdApi.Message> { 
     // ...
     // handle result of the Send Message Function call
 })
