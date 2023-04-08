@@ -39,3 +39,9 @@ Android application written in Kotlin making use of TDLight library to interact 
 [[Example of bare minimum code to run SimpleTelegramClient instance|Example-Bare-Minimum-Simple-Telegram-Client]]
 
 [[Example of ivercomplicated use of Telegram Client in Java Way|Example-overcomplicated-java-way-Telegram-Client]]
+
+### Need to be sorted out
+
+[?](https://github.com/tdlight-team/tdlight/blob/master/example/java/org/drinkless/tdlib/example/Example.java)
+
+[?](https://github.com/tdlight-team/tdlight/blob/master/example/java/org/drinkless/tdlib/Client.java)
