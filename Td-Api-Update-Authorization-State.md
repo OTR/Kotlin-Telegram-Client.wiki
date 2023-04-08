@@ -1,14 +1,10 @@
 # Class `TdApi.UpdateAuthorizationState`
 
-[Td Light Java generated docs](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UpdateAuthorizationState.html)
-
 Represents an incoming update about the authorization state of the user.
 
-## Properties
+## Property
 
-| Name | Type | Description |
-|------|------|-------------|
-| `authorizationState` | `TdApi.AuthorizationState` | New authorization state. May be null |
+ * `authorizationState`: **TdApi.AuthorizationState** - New authorization state. May be null.
 
 `TdApi.AuthorizationState` - is an abstract base class which has the following subclasses:
 
@@ -20,16 +16,16 @@ Represents an incoming update about the authorization state of the user.
 
 | Name & Type | Description |
 | --- | --- |
-| Closed `TdApi.AuthorizationStateClosed` | The user is no longer authorized |
-| Closing `TdApi.AuthorizationStateClosing` | The user is closing the session with the server |
-| Logging Out `TdApi.AuthorizationStateLoggingOut` | The user is logging out |
-| Ready `TdApi.AuthorizationStateReady` | The user is authorized and ready to use the application |
-| Wait Code `TdApi.AuthorizationStateWaitCode` | The user is waiting for the authentication code to be delivered via existing Mobile or Desktop Client |
-| Wait Encryption Key `TdApi.AuthorizationStateWaitEncryptionKey` | **DEPRECATED** The user is currently waiting for the first message to be delivered to the secret chat |
-| Wait Other Device Confirmation `TdApi.AuthorizationStateWaitOtherDeviceConfirmation` | The user is waiting for confirmation from another device |
-| Wait Password `TdApi.AuthorizationStateWaitPassword` | The user is waiting for the user's password to be entered |
-| Wait Phone Number `TdApi.AuthorizationStateWaitPhoneNumber` | The user is waiting for the phone number to be confirmed |
-| Wait Registration `TdApi.AuthorizationStateWaitRegistration` | The user is waiting for registration to be completed |
+| Closed `AuthorizationStateClosed` | The user is no longer authorized |
+| Closing `AuthorizationStateClosing` | The user is closing the session with the server |
+| Logging Out `AuthorizationStateLoggingOut` | The user is logging out |
+| Ready `AuthorizationStateReady` | The user is authorized and ready to use the application |
+| Wait Code `AuthorizationStateWaitCode` | The user is waiting for the authentication code to be delivered via existing Mobile or Desktop Client |
+| Wait Encryption Key `AuthorizationStateWaitEncryptionKey` | **DEPRECATED** The user is currently waiting for the first message to be delivered to the secret chat |
+| Wait Other Device Confirmation `AuthorizationStateWaitOtherDeviceConfirmation` | The user is waiting for confirmation from another device |
+| Wait Password `AuthorizationStateWaitPassword` | The user is waiting for the user's password to be entered |
+| Wait Phone Number `AuthorizationStateWaitPhoneNumber` | The user is waiting for the phone number to be confirmed |
+| Wait Registration `AuthorizationStateWaitRegistration` | The user is waiting for registration to be completed |
 
 ```kotlin
 val authorizationState: TdApi.AuthorizationState = TdApi.UpdateAuthorizationState.authorizationState
