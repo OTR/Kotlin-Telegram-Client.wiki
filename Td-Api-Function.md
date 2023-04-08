@@ -58,3 +58,5 @@ In summary, the `TdApi.Function` class is a key component of the TDLib Telegram 
  * [Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_function.html)
  * [TD Java Interface](https://core.telegram.org/tdlib/Java_Interface)
  * [Generated docs for `TdApi.SendMessage`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.SendMessage.html)
+ * [Generated docs for Client's `send` method](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/Client.html#send-org.drinkless.td.libcore.telegram.TdApi.Function-org.drinkless.td.libcore.telegram.Client.ResultHandler-)
+ * [Generated docs for Client's `ResultHandler`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/Client.ResultHandler.html)
