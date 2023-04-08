@@ -25,12 +25,39 @@ function = TdApi.Function(
 The `TdApi.Function` object can then be passed to the TDLib client's `send()` method to send the function call to the Telegram server:
 
 ```kotlin
-client.send(function)
+val client: TelegramClient = ClientManager.create()
+// ...
+// configure and initialize the client
+// ...
+client.send(TdApi.SendMessage(), ResultHandler<TdApi.Message> { 
+    // ...
+    // handle result of the Send Message Function call
+})
 ```
 
 When the function call is complete, the TDLib client will receive a response from the Telegram server. The response will be an instance of the `TdApi.Object` class, which contains the result of the function call.
 
 In summary, the `TdApi.Function` class is a key component of the TDLib Telegram API, allowing developers to make function calls to the Telegram server and receive responses from the server. By setting the appropriate input parameters and passing the `TdApi.Function` object to the TDLib client's `send()` method, developers can interact with the Telegram API and build custom Telegram applications.
+
+## See also
+
+### Defenition of client's `send` method
+
+```kotlin
+/**
+ * Sends a request to the TDLib.
+ *
+ * @param query            Object representing a query to the TDLib.
+ * @param resultHandler    Result handler with onResult method which will be called with result of the query or with
+ *                         TdApi.Error as parameter. If it is null, nothing will be called.
+ * @param exceptionHandler Exception handler with onException method which will be called on exception thrown from
+ *                         resultHandler. If it is null, then defaultExceptionHandler will be called.
+ * @throws NullPointerException if query is null.
+ */
+<R extends TdApi.Object> void send(TdApi.Function<R> query,
+        ResultHandler<R> resultHandler,
+        ExceptionHandler exceptionHandler);
+```
 
 ## Reference
 
