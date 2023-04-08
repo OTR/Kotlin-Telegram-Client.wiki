@@ -10,6 +10,8 @@ Represents an incoming update about the authorization state of the user.
 |------|------|-------------|
 | `authorizationState` | `TdApi.AuthorizationState` | New authorization state. May be null |
 
+`TdApi.AuthorizationState` - is an abstract base class which has the following subclasses:
+
 ## Possible values of `authorizationState`
 
 | Name & Type | Description |
@@ -34,3 +36,19 @@ when (authorizationState) {
 }
 ```
 
+## Reference
+
+ * [Generated docs for `TdApi.UpdateAuthorizationState`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UpdateAuthorizationState.html)
+ * [Generated docs for `TdApi.AuthorizationState`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationState.html)
+ * [TdApi.AuthorizationStateClosed](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateClosed.html)
+ * [TdApi.AuthorizationStateClosing](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateClosing.html)
+ * [TdApi.AuthorizationStateLoggingOut](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateLoggingOut.html)
+ * [TdApi.AuthorizationStateReady](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateReady.html)
+ * [TdApi.AuthorizationStateWaitCode](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitCode.html)
+ * [TdApi.AuthorizationStateWaitEmailAddress](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitEmailAddress.html)
+ * [TdApi.AuthorizationStateWaitEmailCode](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitEmailCode.html)
+ * [TdApi.AuthorizationStateWaitOtherDeviceConfirmation](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitOtherDeviceConfirmation.html)
+ * [TdApi.AuthorizationStateWaitPassword](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitPassword.html)
+ * [TdApi.AuthorizationStateWaitPhoneNumber](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitPhoneNumber.html)
+ * [TdApi.AuthorizationStateWaitRegistration](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitRegistration.html)
+ * [TdApi.AuthorizationStateWaitTdlibParameters](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationStateWaitTdlibParameters.html)
