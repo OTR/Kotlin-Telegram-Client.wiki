@@ -44,7 +44,7 @@ when (authorizationState) {
 
  * [Generated docs for `TdApi.UpdateAuthorizationState`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.UpdateAuthorizationState.html)
  * [Generated docs for `TdApi.AuthorizationState`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.AuthorizationState.html)
- * [Core Telegram's Team generated docs for `AuthorizationState]`(https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_authorization_state.html)
+ * [Core Telegram's Team generated docs for `AuthorizationState`](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_authorization_state.html)
 
 Reference for subclasses
 
