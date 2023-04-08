@@ -10,7 +10,7 @@ Android application written in Kotlin making use of TDLight library to interact 
 
 [Official generated docs for TD API](https://core.telegram.org/tdlib/docs/td__api_8h.html)
 
-[Schema definition for TD API?](https://github.com/tdlib/td/blob/master/td/generate/scheme/td_api.tl)
+[Schema definition for TD API?](https://github.com/tdlib/td/blob/master/td/generate/scheme/td_api.tl) [More on schema](https://github.com/tdlight-team/tdlight/blob/master/td/generate/scheme/td_api.tl)
 
 ## Documentation for TD Light Java library
 
