@@ -10,22 +10,58 @@ Represents an incoming update about the authorization state of the user.
 
 ## Possible values of `authorizationState`
 
-**_NOTE:_** that **TD Light Java** unlike **TD Lib** has no `Wait Encryption Key` State.
+**_NOTE:_** that **TD Light Java** unlike **TD Lib** has no `Wait Encryption Key` State. `TdApi.AuthorizationStateWaitEncryptionKey` - **DEPRECATED** The user is currently waiting for the first message to be delivered to the secret chat.
 
 [Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1authorization_state_wait_encryption_key.html), [TDLib X ref](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.AuthorizationStateWaitEncryptionKey.html)
 
-| Name & Type | Description |
-| --- | --- |
-| Closed `AuthorizationStateClosed` | The user is no longer authorized |
-| Closing `AuthorizationStateClosing` | The user is closing the session with the server |
-| Logging Out `AuthorizationStateLoggingOut` | The user is logging out |
-| Ready `AuthorizationStateReady` | The user is authorized and ready to use the application |
-| Wait Code `AuthorizationStateWaitCode` | The user is waiting for the authentication code to be delivered via existing Mobile or Desktop Client |
-| Wait Encryption Key `AuthorizationStateWaitEncryptionKey` | **DEPRECATED** The user is currently waiting for the first message to be delivered to the secret chat |
-| Wait Other Device Confirmation `AuthorizationStateWaitOtherDeviceConfirmation` | The user is waiting for confirmation from another device |
-| Wait Password `AuthorizationStateWaitPassword` | The user is waiting for the user's password to be entered |
-| Wait Phone Number `AuthorizationStateWaitPhoneNumber` | The user is waiting for the phone number to be confirmed |
-| Wait Registration `AuthorizationStateWaitRegistration` | The user is waiting for registration to be completed |
+## Closed 
+
+ * `TdApi.AuthorizationStateClosed` - The user is no longer authorized
+
+## Closing
+
+ * `TdApi.AuthorizationStateClosing` - The user is closing the session with the server
+
+## Logging Out
+
+ * `TdApi.AuthorizationStateLoggingOut` - The user is logging out
+
+## Ready
+
+ * `TdApi.AuthorizationStateReady` - The user is authorized and ready to use the application
+
+## Wait Code
+
+ * `TdApi.AuthorizationStateWaitCode` - The user is waiting for the authentication code to be delivered via existing Mobile or Desktop Client
+
+## Wait Email Address
+
+ * `TdApi.AuthorizationStateWaitEmailAddress` - TDLib needs the user's email address to authorize. Call `TdApi.setAuthenticationEmailAddress` to provide the email address, or directly call `TdApi.checkAuthenticationEmailCode` with Apple ID/Google ID token if allowed.
+
+## Wait Email Code
+
+ * `TdApi.AuthorizationStateWaitEmailCode` - TODO
+
+## Wait Other Device Confirmation
+
+ * `TdApi.AuthorizationStateWaitOtherDeviceConfirmation` - The user is waiting for confirmation from another device
+
+## Wait Password
+
+ * `TdApi.AuthorizationStateWaitPassword` - The user is waiting for the user's password to be entered
+
+## Wait Phone Number
+
+ * `TdApi.AuthorizationStateWaitPhoneNumber` - The user is waiting for the phone number to be confirmed
+
+## Wait Registration
+
+ * `TdApi.AuthorizationStateWaitRegistration` - The user is waiting for registration to be completed
+
+## Wait Td Lib Parameters
+
+ * `AuthorizationStateWaitTdlibParameters` - TODO
+
 
 ```kotlin
 val authorizationState: TdApi.AuthorizationState = TdApi.UpdateAuthorizationState.authorizationState
