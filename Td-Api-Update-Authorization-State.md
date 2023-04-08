@@ -14,7 +14,7 @@ Represents an incoming update about the authorization state of the user.
 
 ## Possible values of `authorizationState`
 
-NOTE: that TD Light Java aside from TD Lib has no `Wait Encryption Key` State.
+**_NOTE:_** that **TD Light Java** unlike **TD Lib** has no `Wait Encryption Key` State.
 
 [Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1authorization_state_wait_encryption_key.html), [TDLib X ref](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.AuthorizationStateWaitEncryptionKey.html)
 
