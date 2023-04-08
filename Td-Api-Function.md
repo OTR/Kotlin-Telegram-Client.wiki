@@ -24,7 +24,7 @@ function = TdApi.Function(
 
 The `TdApi.Function` object can then be passed to the TDLib client's `send()` method to send the function call to the Telegram server:
 
-``kotlin
+```kotlin
 client.send(function)
 ```
 
@@ -34,11 +34,7 @@ In summary, the `TdApi.Function` class is a key component of the TDLib Telegram 
 
 ## Reference
 
-[TdApi.Function<R>](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.Function.html)
-
-[TdApi.Function](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.Function.html)
-
-[Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_function.html)
-
-[TD Java Interface](https://core.telegram.org/tdlib/Java_Interface)
-
+ * [TdApi.Function<R>](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.Function.html)
+ * [TdApi.Function](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.Function.html)
+ * [Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_function.html)
+ * [TD Java Interface](https://core.telegram.org/tdlib/Java_Interface)
