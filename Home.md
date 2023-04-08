@@ -45,3 +45,5 @@ Android application written in Kotlin making use of TDLight library to interact 
 [?](https://github.com/tdlight-team/tdlight/blob/master/example/java/org/drinkless/tdlib/example/Example.java)
 
 [?](https://github.com/tdlight-team/tdlight/blob/master/example/java/org/drinkless/tdlib/Client.java)
+
+[?](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_object.html)
