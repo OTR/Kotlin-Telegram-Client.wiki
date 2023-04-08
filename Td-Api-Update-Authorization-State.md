@@ -10,25 +10,25 @@ Represents an incoming update about the authorization state of the user.
 
 ## Possible values of `authorizationState`
 
-**_NOTE:_** that **TD Light Java** unlike **TD Lib** has no `Wait Encryption Key` State. `TdApi.AuthorizationStateWaitEncryptionKey` - **DEPRECATED** The user is currently waiting for the first message to be delivered to the secret chat.
+_**NOTE:** that **TD Light Java** unlike **TD Lib** has no `Wait Encryption Key` State. `TdApi.AuthorizationStateWaitEncryptionKey` - **DEPRECATED** The user is currently waiting for the first message to be delivered to the secret chat._
 
 [Core Telegram ref](https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1authorization_state_wait_encryption_key.html), [TDLib X ref](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.AuthorizationStateWaitEncryptionKey.html)
 
 ## Closed 
 
- * `TdApi.AuthorizationStateClosed` - The user is no longer authorized
+`TdApi.AuthorizationStateClosed` - The user is no longer authorized. TDLib client is in its final state. All databases are closed and all resources are released. No other updates will be received after this. All queries will be responded to with error code 500. To continue working, one must create a new instance of the TDLib client.
 
 ## Closing
 
- * `TdApi.AuthorizationStateClosing` - The user is closing the session with the server
+`TdApi.AuthorizationStateClosing` - The user is closing the session with the server. TDLib is closing, all subsequent queries will be answered with the error 500. Note that closing TDLib can take a while. All resources will be freed only after authorizationStateClosed has been received.
 
 ## Logging Out
 
- * `TdApi.AuthorizationStateLoggingOut` - The user is logging out
+`TdApi.AuthorizationStateLoggingOut` - The user is currently logging out.
 
 ## Ready
 
- * `TdApi.AuthorizationStateReady` - The user is authorized and ready to use the application
+`TdApi.AuthorizationStateReady` - The user is authorized and ready to use the application. The user has been successfully authorized. TDLib is now **ready to answer queries**. That means only after receiving this state you can call [[TdApi Functions|Td-Api-Function]] via `client.send()` or `client.execute()` methods.
 
 ## Wait Code
 
