@@ -75,7 +75,10 @@ Sends a request to TDLib and get the result.
  * `resultHandler` **TdApi.ResultHandler** - Result handler. If it is null, nothing will be called.
 
 ```java
-public <R extends TdApi.Object> void send(TdApi.Function<R> function, GenericResultHandler<R> resultHandler) {
+public <R extends TdApi.Object> void send(
+    TdApi.Function<R> function,
+    GenericResultHandler<R> resultHandler
+)
 ```
 
 ### Send with passed exception handler
@@ -85,8 +88,11 @@ public <R extends TdApi.Object> void send(TdApi.Function<R> function, GenericRes
  * `resultHandler` : **TdApi.ExceptionHandler** - Handle exceptions thrown inside the result handler. If it is null, the default exception handler will be called.
 
 ```java
-public <R extends TdApi.Object> void send(TdApi.Function<R> function, GenericResultHandler<R> resultHandler,
-			ExceptionHandler resultHandlerExceptionHandler)
+public <R extends TdApi.Object> void send(
+    TdApi.Function<R> function,
+    GenericResultHandler<R> resultHandler,
+    ExceptionHandler resultHandlerExceptionHandler
+)
 ```
 
 ### Execute
