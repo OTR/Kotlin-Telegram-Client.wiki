@@ -10,7 +10,28 @@ This class provides a simple way to interact with the Telegram Database Library 
 public SimpleTelegramClient(TDLibSettings settings)
 ```
 
-## Public Properties
+## Class instance Public Properties
+
+### 
+
+```java
+@Override
+public void getAuthenticationData(Consumer<AuthenticationData> result)
+```
+
+## Static Public Properties
+
+### `LOG` field
+
+```java
+public static final Logger LOG = LoggerFactory.getLogger(SimpleTelegramClient.class);
+```
+
+### `blockingExecutor` field
+
+```java
+public static ExecutorService blockingExecutor = Executors.newSingleThreadExecutor();
+```
 
 ## Example
 
