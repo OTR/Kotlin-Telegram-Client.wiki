@@ -28,13 +28,19 @@ public void setClientInteraction(ClientInteraction clientInteraction)
 ### Add Command Handler
 
 ```java
-public <T extends TdApi.Update> void addCommandHandler(String commandName, CommandHandler handler)
+public <T extends TdApi.Update> void addCommandHandler(
+    String commandName,
+    CommandHandler handler
+)
 ```
 
 ### Add Update Handler
 
 ```java
-public <T extends TdApi.Update> void addUpdateHandler(Class<T> updateType, GenericUpdateHandler<T> handler)
+public <T extends TdApi.Update> void addUpdateHandler(
+    Class<T> updateType,
+    GenericUpdateHandler<T> handler
+)
 ```
 
 ### Add Updates Handler
@@ -175,7 +181,11 @@ public SimpleTelegramClientInteraction(ExecutorService blockingExecutor) {
 
 ```java
 @Override
-public void onParameterRequest(InputParameter parameter, ParameterInfo parameterInfo, Consumer<String> result)
+public void onParameterRequest(
+    InputParameter parameter,
+    ParameterInfo parameterInfo,
+    Consumer<String> result
+)
 ```
 
 ## Example
