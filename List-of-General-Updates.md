@@ -8,6 +8,7 @@
 * [[UpdateUnreadChatCount|Td-Api-Update-Unread-Chat-Count]] - represents an update about the number of unread messages in a chat.
 * [[UpdateUnreadMessageCount|Td-Api-Update-Unread-Message-Count]] - represents an update about the number of unread chat messages. It is used to notify the user about the number of unread messages in a chat. The update is sent by TDLib when the number of unread messages in a chat changes. The client can use this update to display the number of unread messages to the user.
 * [[UpdateUser|Td-Api-Update-User]] - This update is sent whenever the user profile information is updated.
+* [[UpdateNewMessage|Td-Api-Update-New-Message]] - A new message was received; can also be an outgoing message.
 
 ## Uninterested Update Types
 
@@ -24,5 +25,10 @@ With strikethrough style marked uninterested Update Types.
 * ~UpdateHavePendingNotifications - represents a change in the user's pending notification state. It is usually sent when there are pending notification updates that haven't been retrieved yet by the user. When a user has pending notifications, the Telegram server will keep them until the user retrieves them. This update is sent to inform the client that there are still pending notifications on the server, even if they haven't been retrieved yet. This class is used to notify the user of pending notifications, so they can retrieve them if they want to.~
 * ~UpdateScopeNotificationSettings - represents an incoming update about changes to notification settings for a given notification scope.~
 * ~UpdateSelectedBackground - represents an update to the selected background in a chat. This update is sent to the client when a user changes the chat's background.~
+* UpdateUserStatus - The user went online or offline.
+
+## Under negitiation
+
+* UpdateChatReadInbox - Incoming messages were read or the number of unread messages has been changed.
 
 
