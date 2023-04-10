@@ -9,6 +9,7 @@
 * [[UpdateUnreadMessageCount|Td-Api-Update-Unread-Message-Count]] - represents an update about the number of unread chat messages. It is used to notify the user about the number of unread messages in a chat. The update is sent by TDLib when the number of unread messages in a chat changes. The client can use this update to display the number of unread messages to the user.
 * [[UpdateUser|Td-Api-Update-User]] - This update is sent whenever the user profile information is updated.
 * [[UpdateNewMessage|Td-Api-Update-New-Message]] - A new message was received; can also be an outgoing message.
+* [[UpdateDeleteMessages|Td-Api-Update-Delete-Messages]] - Some messages were deleted.
 
 ## Uninterested Update Types
 
