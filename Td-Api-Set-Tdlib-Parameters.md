@@ -28,3 +28,4 @@ Sets the parameters for TDLib initialization. Works only when the current author
 
  * [Generated docs for `TdApi.SetTdlibParameters`](https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.SetTdlibParameters.html)
  * [TDlib X](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.SetTdlibParameters.html)
+ * [Generated docs for `TdApi.TdlibParameters`](https://tdlibx.github.io/td/docs/org/drinkless/td/libcore/telegram/TdApi.TdlibParameters.html)
