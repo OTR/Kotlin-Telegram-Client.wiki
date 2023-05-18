@@ -11,3 +11,5 @@ https://prog.world/telegram-test-servers/ ???
 https://shallowdepth.online/posts/2021/12/end-to-end-tests-for-telegram-bots/
 
 https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.TestNetwork.htmlb
+
+Set `useTestDc` parameter of Client constructor https://github.com/OTR/Kotlin-Telegram-Client/wiki/Td-Api-Set-Tdlib-Parameters#constructor-properties
