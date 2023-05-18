@@ -10,4 +10,4 @@ https://prog.world/telegram-test-servers/ ???
 
 https://shallowdepth.online/posts/2021/12/end-to-end-tests-for-telegram-bots/
 
-
+https://tdlight-team.github.io/tdlight-docs/tdlight.api/it/tdlight/jni/TdApi.TestNetwork.htmlb
