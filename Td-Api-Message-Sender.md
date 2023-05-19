@@ -2,7 +2,7 @@
 
 ## Description
 
-Identifier of the sender of the message. Base abstract class that have two subclasses represending kind of the Sender: `TdApi.MessageSenderUser` and `TdApi.MessageSenderChat`
+Identifier of the sender of the message. Base abstract class that have two subclasses representing kind of the Sender: `TdApi.MessageSenderUser` and `TdApi.MessageSenderChat`
 
 ## Class `TdApi.MessageSenderUser`
 
