@@ -11,7 +11,7 @@ A chat entity. (Can be a private chat, basic group, supergroup, or secret chat.)
  * `title` : **String** - Chat title.
  * `photo` : **[[TdApi.ChatPhotoInfo|Td-Api-Chat-Photo-Info]]** - Chat photo; may be null.
  * `permissions` : **TdApi.ChatPermissions** - Actions that non-administrator chat members are allowed to take in the chat.
- * `lastMessage` : **[[TdApi.Message|Td-Api-Message]]** - Last message in the chat; may be null.
+ * `lastMessage` : **[[TdApi.Message|Td-Api-Message]]** - Last message in the chat; _**may be null**_.
  * `positions` : **Array<[[TdApi.ChatPosition|Td-Api-Chat-Position]]** - Positions of the chat in chat lists.
  * `messageSenderId` : **[[TdApi.MessageSender|Td-Api-Message-Sender]]** - Identifier of a user or chat that is selected to send messages in the chat; may be null if the user can't change message sender.
  * `hasProtectedContent` : **Boolean** - True, if chat content can't be saved locally, forwarded, or copied.
